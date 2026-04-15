@@ -27,7 +27,7 @@ class WebView2Activity : AppCompatActivity() {
 
         val webview = findViewById<WebView>(R.id.webview)
 
-        webview.settings.javaScriptEnabled = true
+        webview.settings.javaScriptEnabled = false
         webview.settings.loadWithOverviewMode = true
         webview.settings.useWideViewPort = true
         webview.settings.allowUniversalAccessFromFileURLs = true
